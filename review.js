@@ -40,7 +40,7 @@
     const sample = samples.find((item) => item.claim === cleanClaim);
     return {
       claim: cleanClaim,
-      support: sample ? sample.support : "The fairest reading is that this claim describes a real effect or benefit under some conditions.",
+      support: sample ? sample.support : "A charitable reading is that the claim describes something that can happen under relevant conditions. Consider what those conditions might be.",
       challenge: sample ? sample.challenge : "Check the scope: does the claim hold in every situation, or only for specific conditions, users, or definitions?",
       sourceCheck: (sample ? sample.sourceNeed : "A primary source would need to directly test or document this specific claim, with enough context to assess its limits.") +
         (cleanSource ? " A source reference was provided; its contents have not been checked by this app." : " No source was provided."),

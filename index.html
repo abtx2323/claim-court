@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>Claim Court — Give the internet a second thought</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="review.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top">claim court<span>.</span></a>
+    <div class="header-right"><span class="header-caption">A LITTLE MORE CONTEXT, PLEASE</span><a href="#how-it-works">HOW IT WORKS <span aria-hidden="true">↗</span></a></div>
+  </header>
+
+  <main id="top">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A THINKING TOOL FOR THE INTERNET AGE</p>
+        <h1 id="page-title">Hold that<br><em>thought.</em></h1>
+        <p class="intro-text">Big claim? Let's give it a fair hearing before we pass it on.</p>
+      </div>
+      <div class="intro-aside" aria-hidden="true">
+        <span class="asterisk">✳</span>
+        <p>LESS SCROLLING.<br>MORE QUESTIONING.</p>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Claim review workspace">
+      <div class="input-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow muted">THE STARTING POINT</p><h2>Make your case<span>.</span></h2></div>
+          <span class="step-number">01 / 03</span>
+        </div>
+        <p class="panel-description">Bring a claim you've seen, heard, or just can't stop thinking about.</p>
+
+        <form id="claim-form">
+          <label for="claim">THE CLAIM <span>REQUIRED</span></label>
+          <textarea id="claim" name="claim" maxlength="280" required placeholder="Type a tech claim here..."></textarea>
+          <div class="field-footer"><span>Keep it short and specific.</span><span id="char-count">0 / 280</span></div>
+
+          <div class="sample-heading">NEED A STARTING POINT? <span>TRY A SAMPLE CLAIM</span></div>
+          <div class="samples" id="samples"></div>
+
+          <div class="source-area">
+            <label for="source">SOURCE REFERENCE <span>OPTIONAL</span></label>
+            <input id="source" name="source" type="text" maxlength="500" placeholder="Paste a URL or name a source">
+            <p class="field-help">Add a reference you've reviewed. This app cannot open or verify it.</p>
+            <label for="assessment" class="assessment-label">YOUR READING OF THE SOURCE</label>
+            <select id="assessment" name="assessment">
+              <option value="unsure">Not assessed / unsure</option>
+              <option value="supports">It supports the claim</option>
+              <option value="contradicts">It contradicts the claim</option>
+            </select>
+          </div>
+          <button class="submit-button" type="submit"><span>Review this claim</span><span aria-hidden="true">↗</span></button>
+          <p class="privacy-note"><span aria-hidden="true">✳</span> PRIVATE BY DESIGN. EVERYTHING STAYS IN YOUR BROWSER.</p>
+        </form>
+      </div>
+
+      <div class="review-panel" id="review-panel" aria-labelledby="review-title">
+        <div class="panel-heading review-heading">
+          <div><p class="eyebrow muted">THE OTHER SIDE OF THE STORY</p><h2 id="review-title">The review<span>.</span></h2></div>
+          <span class="step-number">02 / 03</span>
+        </div>
+        <div class="case-meta"><span>CASE FILE <b>001</b></span><span id="case-status">AWAITING CLAIM <i></i></span></div>
+        <div class="review-stack" id="review-stack">
+          <article class="review-card pending" id="support-card">
+            <div class="card-icon support-icon" aria-hidden="true">↗</div>
+            <div class="card-content"><div class="card-top"><h3>Support</h3><span>01</span></div><p>The strongest fair reading of the claim.</p></div>
+          </article>
+          <article class="review-card pending" id="challenge-card">
+            <div class="card-icon challenge-icon" aria-hidden="true">↙</div>
+            <div class="card-content"><div class="card-top"><h3>Challenge</h3><span>02</span></div><p>The missing context or common misread.</p></div>
+          </article>
+          <article class="review-card pending" id="source-card">
+            <div class="card-icon source-icon" aria-hidden="true">⌕</div>
+            <div class="card-content"><div class="card-top"><h3>Source check</h3><span>03</span></div><p>What would it take to back this up?</p></div>
+          </article>
+        </div>
+        <div class="waiting" id="waiting"><span aria-hidden="true">✳</span><p>Every good question deserves<br>a closer look.</p></div>
+        <div class="verdict" id="verdict" hidden>
+          <div><p class="eyebrow">THE VERDICT</p><p class="verdict-explanation" id="verdict-explanation"></p></div>
+          <strong id="verdict-stamp"></strong>
+        </div>
+        <p class="sr-only" id="review-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="receipt" id="receipt" hidden aria-labelledby="receipt-title">
+      <div class="receipt-heading"><div><p class="eyebrow">KEEP THE CONTEXT</p><h2 id="receipt-title">The receipt<span>.</span></h2></div><span class="step-number">03 / 03</span></div>
+      <p class="receipt-subtitle">A little record of the bigger picture.</p>
+      <dl id="receipt-list"></dl>
+      <p class="receipt-footnote">A THINKING AID, NOT AN AUTOMATED FACT CHECK. YOUR SOURCE ASSESSMENT DETERMINES THE VERDICT.</p>
+    </section>
+
+    <section class="how" id="how-it-works" aria-labelledby="how-title">
+      <div class="how-intro"><p class="eyebrow">A NOTE FROM THE COURT</p><h2 id="how-title">Curiosity over<br><em>certainty.</em></h2></div>
+      <div class="how-copy"><h3>How it works <span aria-hidden="true">↗</span></h3><p>Enter a claim and watch it get a fair reading, a challenge, and a source check. Add a source and your own assessment to inform the verdict; without a source, it's always unverified.</p><p>This is a structured thinking aid, not a fact-checker. It doesn't read links or independently verify claims. Check primary sources before sharing.</p></div>
+    </section>
+  </main>
+  <footer><span class="footer-brand">claim court<span>.</span></span><span>MADE FOR THE CURIOUS, NOT THE CERTAIN.</span><span>TAKE A BEAT. ASK A QUESTION. ✳</span></footer>
+</body>
+</html>
