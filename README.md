@@ -15,3 +15,7 @@ Claim Court does not open links, evaluate source contents, or independently fact
 ## Tests
 
 With Node.js installed, run `node --test review.test.js`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
