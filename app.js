@@ -17,8 +17,9 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "sample-chip";
-    button.textContent = "Sample claim: " + ["Password strength", "Private browsing", "More features"][index] + " ↗";
-    button.setAttribute("aria-label", "Use sample claim: " + sample.claim);
+    const label = "Sample claim: " + ["Password strength", "Private browsing", "More features"][index];
+    button.textContent = label + " ↗";
+    button.setAttribute("aria-label", label + ". " + sample.claim);
     button.addEventListener("click", () => {
       claim.value = sample.claim;
       claim.setCustomValidity("");
